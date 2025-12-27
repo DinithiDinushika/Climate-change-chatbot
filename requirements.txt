@@ -1,0 +1,8 @@
+streamlit>=1.30.0
+chromadb>=0.4.24
+pypdf>=4.0.0
+langchain>=0.1.16
+sentence-transformers>=2.2.2
+tiktoken>=0.6.0
+python-dotenv>=1.0.0
+huggingface_hub>=0.23.0
